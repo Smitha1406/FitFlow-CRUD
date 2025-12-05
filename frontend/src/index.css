@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom tweaks */
+.header-title {
+  letter-spacing: -0.5px;
+}
+
+/* page background to show header clearly */
+body { background: #f7fafc; }
+
+/* Ensure buttons are visually similar across browsers */
+button { outline: none; }
